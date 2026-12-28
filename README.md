@@ -15,9 +15,9 @@
 
 | 기기 | 파일 | 쓸 수 있는 곳 | 가짜 Wi-Fi에 붙으면 |
 |---|---|---|---|
-| 윈도우 10 이상 | [Bangpae-WiFi-Setup-1.4.exe](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.exe) | 집, 회사 | 끊고, 등록한 Wi-Fi로 다시 연결 |
+| 윈도우 10 이상 | [Bangpae-WiFi-Setup-1.4.exe](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.exe) | 집, 회사 | 자동으로 끊고, 등록한 Wi-Fi로 다시 연결 |
 | 안드로이드 11 이상 | [Bangpae-WiFi-1.4.apk](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-1.4.apk) | 집, 회사 | 경고 알림을 자동으로 띄움 |
-| 맥(M1 이후 애플 칩, macOS 13 이상) | [Bangpae-WiFi-Setup-1.4.pkg](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.pkg) | 집, 작은 사무실(회사용은 추후 개발 예정) | 끊고, 2분 안에 또 붙으면 Wi-Fi 끄기 |
+| 맥(M1 이후 애플 칩, macOS 13 이상) | [Bangpae-WiFi-Setup-1.4.pkg](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.pkg) | 집, 작은 사무실(회사용은 추후 개발 예정) | 자동으로 끊고, 2분 안에 또 붙으면 Wi-Fi 끄기 |
 
 - **안드로이드는 왜 알림만 띄우나요?**
 
