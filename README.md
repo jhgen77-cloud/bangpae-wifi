@@ -13,15 +13,17 @@
 
 내 기기에 맞는 파일 이름을 누르면 바로 받습니다.
 
-| 기기 | 파일 | 쓸 수 있는 곳 |
-|---|---|---|
-| 윈도우 10 이상 | [Bangpae-WiFi-Setup-1.4.exe](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.exe) | 집, 회사 |
-| 안드로이드 11 이상 | [Bangpae-WiFi-1.4.apk](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-1.4.apk) | 집, 회사(경고만) |
-| 맥(M1 이후 애플 칩, macOS 13 이상) | [Bangpae-WiFi-Setup-1.4.pkg](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.pkg) | 집, 작은 사무실(회사용은 추후 개발 예정) |
+| 기기 | 파일 | 쓸 수 있는 곳 | 가짜 Wi-Fi에 붙으면 |
+|---|---|---|---|
+| 윈도우 10 이상 | [Bangpae-WiFi-Setup-1.4.exe](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.exe) | 집, 회사 | 끊고, 등록한 Wi-Fi로 다시 연결 |
+| 안드로이드 11 이상 | [Bangpae-WiFi-1.4.apk](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-1.4.apk) | 집, 회사 | 경고 알림을 자동으로 띄움 |
+| 맥(M1 이후 애플 칩, macOS 13 이상) | [Bangpae-WiFi-Setup-1.4.pkg](https://github.com/jhgen77-cloud/bangpae-wifi/raw/main/download/Bangpae-WiFi-Setup-1.4.pkg) | 집, 작은 사무실(회사용은 추후 개발 예정) | 끊고, 2분 안에 또 붙으면 Wi-Fi 끄기 |
+
+**안드로이드는 왜 알림만 띄우나요?** 안드로이드는 앱이 Wi-Fi 연결을 끊지 못하게 막아 둡니다. 그래서 끊는 대신 경고 알림을 자동으로 띄워 줍니다. 앱에서 **감시 켜기**를 눌러 두면 화면이 꺼져 있어도 뜹니다. 알림이 뜨면 Wi-Fi를 직접 꺼 주세요.
 
 아이폰과 아이패드는 지원하지 않습니다. 애플이 앱에 주변 Wi-Fi 정보를 주지 않습니다.
 
-회사 기기에 설치할 때는 먼저 회사 보안 담당자에게 확인하세요.
+회사 기기에 설치할 때는 회사 보안 담당자의 확인이 필요할 수 있습니다.
 
 ## 설치
 
